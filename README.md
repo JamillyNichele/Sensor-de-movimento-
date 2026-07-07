@@ -78,6 +78,3 @@ void loop() {
 - Registrar horário das detecções com módulo RTC.
 - Enviar notificações via módulo ESP-01 (Wi-Fi).
 
----
-
-Projeto desenvolvido como parte dos meus estudos em Engenharia de Computação (UNIFATEC).
